@@ -1,0 +1,3 @@
+- index.html を直下へ
+- .nojekyll を直下へ
+- main / root で Pages を有効化
